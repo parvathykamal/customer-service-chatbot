@@ -1,0 +1,230 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "greetings",
+        "what's up",
+        "howdy"
+      ],
+      "responses": [
+        "Hello! Welcome to TechStore customer service. How can I assist you today?",
+        "Hi there! I'm here to help. What can I do for you?",
+        "Greetings! How may I help you today?",
+        "Hey! Thanks for reaching out. What do you need help with?"
+      ]
+    },
+    {
+      "tag": "business_hours",
+      "patterns": [
+        "hours",
+        "timing",
+        "open",
+        "close",
+        "schedule",
+        "when open",
+        "operating hours",
+        "store hours",
+        "working hours",
+        "what time"
+      ],
+      "responses": [
+        "We are open:\n• Monday to Friday: 9:00 AM - 6:00 PM\n• Saturday: 10:00 AM - 4:00 PM\n• Sunday: Closed",
+        "Our business hours are:\n• Weekdays (Mon-Fri): 9:00 AM - 6:00 PM\n• Saturday: 10:00 AM - 4:00 PM\n• We're closed on Sundays"
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "phone",
+        "email",
+        "reach",
+        "call",
+        "address",
+        "location",
+        "where are you",
+        "how to contact",
+        "get in touch"
+      ],
+      "responses": [
+        "You can reach us at:\n📧 Email: support@techstore.com\n📞 Phone: +1-800-123-4567\n📍 Address: 123 Business Street, Tech City, TC 12345",
+        "Contact Information:\n• Email: support@techstore.com\n• Phone: +1-800-123-4567\n• Website: www.techstore.com\n• Address: 123 Business Street, Tech City, TC 12345"
+      ]
+    },
+    {
+      "tag": "products",
+      "patterns": [
+        "product",
+        "service",
+        "offer",
+        "sell",
+        "available",
+        "catalog",
+        "items",
+        "what do you have",
+        "what do you sell",
+        "merchandise"
+      ],
+      "responses": [
+        "We offer a wide range of products:\n• Electronics (Laptops, Phones, Tablets)\n• Home Appliances\n• Gaming Consoles & Accessories\n• Smart Home Devices\n• Audio Equipment\nVisit www.techstore.com/products for our complete catalog!",
+        "Our product categories include:\n✓ Electronics\n✓ Home Appliances\n✓ Gaming\n✓ Smart Home\n✓ Audio & Video\nWhat type of product are you looking for?"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "order",
+        "track",
+        "delivery",
+        "shipping",
+        "status",
+        "where is my order",
+        "tracking",
+        "package",
+        "shipment",
+        "order number"
+      ],
+      "responses": [
+        "To track your order:\n1. Visit www.techstore.com/track\n2. Enter your order number (format: ORD-XXXXX)\n3. Or log into your account under 'My Orders'\n\nNeed help with a specific order? Please provide your order number.",
+        "I can help you track your order! You can:\n• Check status at www.techstore.com/track\n• Log into your account > My Orders\n• Call us at +1-800-123-4567 with your order number\n\nDo you have your order number handy?"
+      ]
+    },
+    {
+      "tag": "return_refund",
+      "patterns": [
+        "return",
+        "refund",
+        "exchange",
+        "money back",
+        "replace",
+        "send back",
+        "not satisfied",
+        "defective",
+        "warranty"
+      ],
+      "responses": [
+        "Return & Refund Policy:\n✓ 30-day return window from purchase date\n✓ Items must be unused and in original packaging\n✓ Proof of purchase required\n✓ Refunds processed within 5-7 business days\n✓ Free return shipping for defective items\n\nWould you like to initiate a return?",
+        "Our return policy:\n• 30 days to return from purchase\n• Item must be in original condition\n• Original packaging required\n• Refund to original payment method in 5-7 days\n\nNeed help with a return? I can guide you through the process."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "payment",
+        "pay",
+        "credit card",
+        "debit",
+        "paypal",
+        "cash",
+        "payment method",
+        "how to pay",
+        "accepted payment"
+      ],
+      "responses": [
+        "We accept the following payment methods:\n💳 Credit/Debit Cards (Visa, Mastercard, Amex, Discover)\n💰 PayPal\n🏦 Bank Transfer\n📱 Apple Pay / Google Pay\n💵 Cash on Delivery (selected areas)",
+        "Payment Options:\n• All major credit/debit cards\n• PayPal\n• Digital wallets (Apple Pay, Google Pay)\n• Bank transfers\n• Cash on Delivery (where available)\n\nAll transactions are secure and encrypted!"
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "shipping",
+        "delivery time",
+        "how long",
+        "shipping cost",
+        "free shipping",
+        "delivery fee",
+        "express delivery"
+      ],
+      "responses": [
+        "Shipping Information:\n📦 Standard Delivery: 5-7 business days ($5.99)\n🚀 Express Delivery: 2-3 business days ($12.99)\n✈️ Overnight: Next business day ($24.99)\n🎉 FREE standard shipping on orders over $50!\n\nDelivery times may vary based on location.",
+        "We offer multiple shipping options:\n• Standard (5-7 days): $5.99\n• Express (2-3 days): $12.99\n• Overnight: $24.99\n• FREE shipping on orders $50+\n\nWhat's your preferred delivery method?"
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "complaint",
+        "issue",
+        "problem",
+        "not working",
+        "defective",
+        "broken",
+        "damaged",
+        "poor quality",
+        "dissatisfied",
+        "unhappy"
+      ],
+      "responses": [
+        "I'm sorry to hear you're experiencing an issue. Your satisfaction is our priority.\n\nPlease provide:\n• Order number\n• Description of the problem\n• Photos (if applicable)\n\nOr call our support team directly at +1-800-123-4567 for immediate assistance.",
+        "We apologize for any inconvenience. We're here to help resolve this.\n\nYou can:\n1. Email details to support@techstore.com\n2. Call us at +1-800-123-4567\n3. Chat with a live agent on our website\n\nWhat's the nature of your issue?"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank",
+        "thanks",
+        "appreciate",
+        "grateful",
+        "thank you",
+        "thx",
+        "ty"
+      ],
+      "responses": [
+        "You're very welcome! Is there anything else I can help you with today?",
+        "Happy to help! Feel free to ask if you have more questions.",
+        "My pleasure! Don't hesitate to reach out if you need anything else.",
+        "Glad I could assist! Have a wonderful day!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "exit",
+        "quit",
+        "see you",
+        "later",
+        "take care",
+        "have a good day"
+      ],
+      "responses": [
+        "Goodbye! Thank you for contacting TechStore. Have a great day!",
+        "Thank you for chatting with us! Feel free to return anytime. Goodbye!",
+        "Take care! We're here 24/7 if you need us. Goodbye!",
+        "Thanks for visiting! Have a wonderful day!"
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "assist",
+        "support",
+        "what can you do",
+        "capabilities",
+        "how can you help",
+        "options"
+      ],
+      "responses": [
+        "I can help you with:\n✓ Business hours and contact information\n✓ Product inquiries and catalog\n✓ Order tracking and status\n✓ Shipping and delivery information\n✓ Returns, refunds, and exchanges\n✓ Payment methods\n✓ General customer support\n\nWhat would you like to know?"
+      ]
+    }
+  ],
+  "fallback_responses": [
+    "I'm not sure I understand. Could you please rephrase your question?",
+    "I don't have specific information about that. Would you like to speak with a human agent at +1-800-123-4567?",
+    "I'm still learning! Could you try asking in a different way, or contact our support team?",
+    "That's beyond my current knowledge. Please email support@techstore.com for detailed assistance.",
+    "I didn't quite catch that. Can you provide more details or ask in another way?"
+  ]
+}

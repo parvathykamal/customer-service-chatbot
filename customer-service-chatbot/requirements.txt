@@ -1,0 +1,4 @@
+# Customer Service Chatbot Dependencies
+# Install using: pip install -r requirements.txt
+
+nltk>=3.8.1
